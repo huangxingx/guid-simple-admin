@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(pnpm:*)",
+      "Bash(findstr:*)",
+      "Bash(npm install:*)",
+      "Bash(xargs grep:*)",
+      "Bash(mvn clean:*)",
+      "Bash(ls:*)",
+      "Bash(mvn.cmd:*)",
+      "Bash(pnpm build:*)",
+      "Bash(pnpm add:*)",
+      "Bash(pnpm test:unit:*)",
+      "Bash(curl:*)",
+      "Bash(pnpm dev:*)",
+      "Bash(netstat:*)"
+    ]
+  }
+}
